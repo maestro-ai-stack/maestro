@@ -1,18 +1,14 @@
-<div align="center">
-
-# Maestro AI Stack
-
-### Complex engineering should compound, not restart.
-
-Every project we deliver produces two things: the client's result, and a reusable AI module that makes the next project faster. These are the open-source engines that power the flywheel.
-
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
-[![maestro.onl](https://img.shields.io/badge/maestro.onl-website-black)](https://maestro.onl)
-
-[Website](https://maestro.onl) · [RA Data (Live Product)](https://ra.maestro.onl) · [Get in Touch](mailto:hello@maestro.onl)
-
-</div>
+<p align="center"><img src=".github/maestro-logo.png" alt="Maestro" width="120" /></p>
+<h1 align="center">maestro-hero</h1>
+<p align="center"><strong>Complex engineering should compound, not restart.</strong></p>
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License: MIT" /></a>
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.11%2B-blue.svg" alt="Python 3.11+" /></a>
+  <a href="https://maestro.onl"><img src="https://img.shields.io/badge/maestro.onl-website-black" alt="maestro.onl" /></a>
+</p>
+<p align="center">
+  <a href="https://maestro.onl">Website</a> · <a href="https://ra.maestro.onl">RA Data (Live Product)</a> · <a href="mailto:hello@maestro.onl">Get in Touch</a>
+</p>
 
 ---
 
@@ -172,8 +168,4 @@ Founded by [Li Ding](https://x.com/kleon_ai) — engineer, former ByteDance tech
 
 ---
 
-<div align="center">
-
-**If this resonates, a ⭐ helps others find us.**
-
-</div>
+<p align="center">Built by <a href="https://maestro.onl">Maestro</a> — Singapore AI product studio.</p>
